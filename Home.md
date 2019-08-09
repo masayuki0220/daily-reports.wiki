@@ -9,3 +9,11 @@ https://script.google.com/home/usersettings
 ```
 clasp login
 ```
+
+# Tips
+
+## サーバーのスクリプトをローカルにコピーする。
+
+```
+clasp clone [ScriptID]
+```
